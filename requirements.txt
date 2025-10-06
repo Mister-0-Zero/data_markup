@@ -1,0 +1,9 @@
+pandas
+openpyxl
+requests
+numpy
+scikit-learn
+# Быстрые многоязычные эмбеддинги (рекомендуется)
+sentence-transformers
+# FAISS-индекс (опционально, ускорение поиска). На Windows используйте faiss-cpu
+faiss-cpu
